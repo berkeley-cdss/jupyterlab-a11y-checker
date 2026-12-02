@@ -10,7 +10,7 @@
   },
   "resolutions": {
     "esbuild": ">=0.28.1",
-    "minimatch": ">=11.0.1",
+    "minimatch": ">=11.0.8",
     "**/@jupyter/builder/glob": "^14.0.2",
     "katex": "0.18.4",
     "tar": ">=7.5.11",
